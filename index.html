@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form onsubmit="event.preventDefault(); Buscar()">
+        <label for="cidade">Digite o nome da cidade:</label>
+        <input type="text" placeholder="Cidade" id="cidade">
+        <button onclick="Buscar()">Buscar</button>
+    </form>
+
+    <p id="resposta"></p>
+    <p>API de clima utilizada:<a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
